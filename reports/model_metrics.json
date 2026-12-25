@@ -1,0 +1,48 @@
+{
+    "model": "Logistic Regression",
+    "training_records": 4000,
+    "testing_records": 1000,
+    "features": [
+        "region",
+        "age_band",
+        "cust_tier_cd",
+        "primary_channel",
+        "chnl_src_id",
+        "tenure_days",
+        "email_opt_in",
+        "last_campaign_id",
+        "total_orders",
+        "adjusted_orders",
+        "return_rate",
+        "net_lifetime_spend_usd",
+        "avg_order_value_usd",
+        "recency_days",
+        "distinct_categories",
+        "total_tickets",
+        "escalated_tickets",
+        "avg_resolution_hours",
+        "avg_csat_score",
+        "web_events_90d",
+        "add_to_cart_90d",
+        "checkout_starts_90d",
+        "avg_session_sec_90d"
+    ],
+    "baseline_accuracy": 0.807,
+    "accuracy": 0.831,
+    "precision": 0.5422535211267606,
+    "recall": 0.7979274611398963,
+    "f1_score": 0.6457023060796646,
+    "roc_auc": 0.8754293712399921,
+    "confusion_matrix": [
+        [
+            677,
+            130
+        ],
+        [
+            39,
+            154
+        ]
+    ],
+    "sklearn_version": "1.6.1",
+    "dataset_type": "Synthetic"
+}

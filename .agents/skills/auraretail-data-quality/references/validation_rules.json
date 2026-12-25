@@ -1,0 +1,152 @@
+{
+    "tables": {
+        "customers": {
+            "expected_rows": 5000,
+            "primary_key": "customer_id",
+            "required_columns": [
+                "customer_id",
+                "signup_date",
+                "tenure_days",
+                "region",
+                "age_band",
+                "cust_tier_cd",
+                "primary_channel",
+                "chnl_src_id",
+                "email_opt_in",
+                "last_campaign_id",
+                "churned"
+            ]
+        },
+        "orders": {
+            "expected_rows": 29300,
+            "primary_key": "order_id",
+            "required_columns": [
+                "order_id",
+                "customer_id",
+                "order_date",
+                "region",
+                "product_category",
+                "quantity",
+                "gross_amount_usd",
+                "discount_usd",
+                "net_amount_usd",
+                "rev_adj_flg",
+                "order_channel"
+            ]
+        },
+        "support_tickets": {
+            "expected_rows": 2493,
+            "primary_key": "ticket_id",
+            "required_columns": [
+                "ticket_id",
+                "customer_id",
+                "created_date",
+                "issue_category",
+                "resolution_hours",
+                "is_escalated",
+                "csat_score"
+            ]
+        },
+        "web_events": {
+            "expected_rows": 43614,
+            "primary_key": "event_id",
+            "required_columns": [
+                "event_id",
+                "customer_id",
+                "event_timestamp",
+                "event_type",
+                "session_duration_sec",
+                "device_type"
+            ]
+        },
+        "marketing_campaigns": {
+            "expected_rows": 6,
+            "primary_key": "campaign_id",
+            "required_columns": [
+                "campaign_id",
+                "campaign_name",
+                "channel",
+                "start_date",
+                "end_date",
+                "discount_pct",
+                "spend_usd",
+                "target_tier_cd"
+            ]
+        }
+    },
+    "relationships": [
+        {
+            "child": "orders",
+            "column": "customer_id",
+            "parent": "customers",
+            "parent_column": "customer_id",
+            "optional": false
+        },
+        {
+            "child": "support_tickets",
+            "column": "customer_id",
+            "parent": "customers",
+            "parent_column": "customer_id",
+            "optional": false
+        },
+        {
+            "child": "web_events",
+            "column": "customer_id",
+            "parent": "customers",
+            "parent_column": "customer_id",
+            "optional": false
+        },
+        {
+            "child": "customers",
+            "column": "last_campaign_id",
+            "parent": "marketing_campaigns",
+            "parent_column": "campaign_id",
+            "optional": true
+        }
+    ],
+    "missing_checks": [
+        {
+            "table": "customers",
+            "column": "age_band",
+            "severity": "WARN"
+        },
+        {
+            "table": "customers",
+            "column": "last_campaign_id",
+            "severity": "INFO"
+        },
+        {
+            "table": "support_tickets",
+            "column": "csat_score",
+            "severity": "WARN"
+        }
+    ],
+    "negative_checks": [
+        {
+            "table": "orders",
+            "column": "gross_amount_usd"
+        },
+        {
+            "table": "orders",
+            "column": "net_amount_usd"
+        }
+    ],
+    "domain_checks": [
+        {
+            "table": "customers",
+            "column": "churned",
+            "allowed": [
+                "0",
+                "1"
+            ]
+        },
+        {
+            "table": "orders",
+            "column": "rev_adj_flg",
+            "allowed": [
+                "Y",
+                "N"
+            ]
+        }
+    ]
+}

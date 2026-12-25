@@ -1,0 +1,275 @@
+{
+    "overall_status": "FAIL",
+    "summary": {
+        "PASS": 25,
+        "FAIL": 3,
+        "WARN": 4,
+        "INFO": 1
+    },
+    "checks": [
+        {
+            "table": "customers",
+            "check": "row_count",
+            "actual": 5000,
+            "expected": 5000,
+            "status": "PASS",
+            "note": ""
+        },
+        {
+            "table": "customers",
+            "check": "missing_required_columns",
+            "actual": 0,
+            "expected": 0,
+            "status": "PASS",
+            "note": ""
+        },
+        {
+            "table": "customers",
+            "check": "missing_primary_keys",
+            "actual": 0,
+            "expected": 0,
+            "status": "PASS",
+            "note": ""
+        },
+        {
+            "table": "customers",
+            "check": "duplicate_primary_keys",
+            "actual": 0,
+            "expected": 0,
+            "status": "PASS",
+            "note": ""
+        },
+        {
+            "table": "orders",
+            "check": "row_count",
+            "actual": 29300,
+            "expected": 29300,
+            "status": "PASS",
+            "note": ""
+        },
+        {
+            "table": "orders",
+            "check": "missing_required_columns",
+            "actual": 0,
+            "expected": 0,
+            "status": "PASS",
+            "note": ""
+        },
+        {
+            "table": "orders",
+            "check": "missing_primary_keys",
+            "actual": 0,
+            "expected": 0,
+            "status": "PASS",
+            "note": ""
+        },
+        {
+            "table": "orders",
+            "check": "duplicate_primary_keys",
+            "actual": 1,
+            "expected": 0,
+            "status": "FAIL",
+            "note": ""
+        },
+        {
+            "table": "support_tickets",
+            "check": "row_count",
+            "actual": 2493,
+            "expected": 2493,
+            "status": "PASS",
+            "note": ""
+        },
+        {
+            "table": "support_tickets",
+            "check": "missing_required_columns",
+            "actual": 0,
+            "expected": 0,
+            "status": "PASS",
+            "note": ""
+        },
+        {
+            "table": "support_tickets",
+            "check": "missing_primary_keys",
+            "actual": 0,
+            "expected": 0,
+            "status": "PASS",
+            "note": ""
+        },
+        {
+            "table": "support_tickets",
+            "check": "duplicate_primary_keys",
+            "actual": 0,
+            "expected": 0,
+            "status": "PASS",
+            "note": ""
+        },
+        {
+            "table": "web_events",
+            "check": "row_count",
+            "actual": 43614,
+            "expected": 43614,
+            "status": "PASS",
+            "note": ""
+        },
+        {
+            "table": "web_events",
+            "check": "missing_required_columns",
+            "actual": 0,
+            "expected": 0,
+            "status": "PASS",
+            "note": ""
+        },
+        {
+            "table": "web_events",
+            "check": "missing_primary_keys",
+            "actual": 0,
+            "expected": 0,
+            "status": "PASS",
+            "note": ""
+        },
+        {
+            "table": "web_events",
+            "check": "duplicate_primary_keys",
+            "actual": 0,
+            "expected": 0,
+            "status": "PASS",
+            "note": ""
+        },
+        {
+            "table": "marketing_campaigns",
+            "check": "row_count",
+            "actual": 6,
+            "expected": 6,
+            "status": "PASS",
+            "note": ""
+        },
+        {
+            "table": "marketing_campaigns",
+            "check": "missing_required_columns",
+            "actual": 0,
+            "expected": 0,
+            "status": "PASS",
+            "note": ""
+        },
+        {
+            "table": "marketing_campaigns",
+            "check": "missing_primary_keys",
+            "actual": 0,
+            "expected": 0,
+            "status": "PASS",
+            "note": ""
+        },
+        {
+            "table": "marketing_campaigns",
+            "check": "duplicate_primary_keys",
+            "actual": 0,
+            "expected": 0,
+            "status": "PASS",
+            "note": ""
+        },
+        {
+            "table": "orders",
+            "check": "invalid_reference_to_customers",
+            "actual": 1,
+            "expected": 0,
+            "status": "FAIL",
+            "note": ""
+        },
+        {
+            "table": "support_tickets",
+            "check": "invalid_reference_to_customers",
+            "actual": 0,
+            "expected": 0,
+            "status": "PASS",
+            "note": ""
+        },
+        {
+            "table": "web_events",
+            "check": "invalid_reference_to_customers",
+            "actual": 0,
+            "expected": 0,
+            "status": "PASS",
+            "note": ""
+        },
+        {
+            "table": "customers",
+            "check": "invalid_reference_to_marketing_campaigns",
+            "actual": 0,
+            "expected": 0,
+            "status": "PASS",
+            "note": ""
+        },
+        {
+            "table": "customers",
+            "check": "missing_age_band",
+            "actual": 194,
+            "expected": 0,
+            "status": "WARN",
+            "note": ""
+        },
+        {
+            "table": "customers",
+            "check": "missing_last_campaign_id",
+            "actual": 2132,
+            "expected": null,
+            "status": "INFO",
+            "note": ""
+        },
+        {
+            "table": "support_tickets",
+            "check": "missing_csat_score",
+            "actual": 154,
+            "expected": 0,
+            "status": "WARN",
+            "note": ""
+        },
+        {
+            "table": "orders",
+            "check": "invalid_numeric_gross_amount_usd",
+            "actual": 0,
+            "expected": 0,
+            "status": "PASS",
+            "note": ""
+        },
+        {
+            "table": "orders",
+            "check": "negative_gross_amount_usd",
+            "actual": 78,
+            "expected": 0,
+            "status": "WARN",
+            "note": ""
+        },
+        {
+            "table": "orders",
+            "check": "invalid_numeric_net_amount_usd",
+            "actual": 0,
+            "expected": 0,
+            "status": "PASS",
+            "note": ""
+        },
+        {
+            "table": "orders",
+            "check": "negative_net_amount_usd",
+            "actual": 78,
+            "expected": 0,
+            "status": "WARN",
+            "note": ""
+        },
+        {
+            "table": "customers",
+            "check": "invalid_domain_churned",
+            "actual": 1,
+            "expected": 0,
+            "status": "FAIL",
+            "note": ""
+        },
+        {
+            "table": "orders",
+            "check": "invalid_domain_rev_adj_flg",
+            "actual": 0,
+            "expected": 0,
+            "status": "PASS",
+            "note": ""
+        }
+    ]
+}
