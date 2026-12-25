@@ -1,6 +1,6 @@
 # AuraRetail Data Engineering Pipeline & Data Quality Agent Skill
 
-A hands-on, data-engineering-focused extension of **Google Code Vipassana Season 17 — Skill Ville, Project 1**. It demonstrates a retail batch data pipeline using Python and BigQuery, a synthetic churn classification baseline, and a reusable AI-assisted data quality validation skill.
+A hands-on, data-engineering-focused extension of **Google Code Vipassana Season 17 - Skill Ville, Project 1**. It demonstrates a retail batch data pipeline using Python and BigQuery, a synthetic churn classification baseline, and a reusable AI-assisted data quality validation skill.
 
 **Author:** Manasa Vannam
 
@@ -67,7 +67,7 @@ This is a learning dataset, not real business or customer information.
 
 The skill lives at `.agents/skills/auraretail-data-quality/`. Its instructions tell a coding agent how to run the validator and interpret the JSON report.
 
-### Quick start — run the skill locally
+### Quick start - run the skill locally
 
 Use Python 3.10 or newer (the validator was also independently executed under Python 3.12.16 and pandas 2.2.3). From the repository root, install the dependencies:
 
