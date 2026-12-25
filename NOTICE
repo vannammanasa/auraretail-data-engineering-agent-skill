@@ -1,0 +1,21 @@
+AuraRetail Data Engineering Pipeline & Data Quality Agent Skill
+
+Upstream attribution:
+Copyright 2026 Abirami Sukumaran
+
+Original project:
+Project 1: Agents for Data Scientists on Gemini (BigQuery & Colab Enterprise)
+https://github.com/AbiramiSukumaran/project-01-data-science-agent
+Upstream revision: 6bd729a7e64f7354564255a8cd546d906e4eb69c
+
+The upstream work is licensed under the Apache License, Version 2.0.
+The synthetic AuraRetail CSV data was produced using the upstream generator.
+The analytical SQL view definitions were adapted with project and dataset
+identifiers and additional explanatory comments.
+
+This independent extension adds a configurable data quality validation
+engine, structured agent instructions, tests, validation reports,
+documented cloud pipeline, and local baseline classification workflow.
+
+This project is a learning contribution to the Code Vipassana Skill Ville
+challenge and is not an official Google product or certification.
